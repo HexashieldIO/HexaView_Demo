@@ -33,7 +33,7 @@ Work from `C:\Users\Marc\Documents\GitHub\HexaView_Demo_ORG`.
    ```
    Both must pass. Scan for banned words, which must never appear anywhere in the app:
    ```bash
-   grep -rniE "whiteintel|nozomi|copla|\bquic\b" src
+   grep -rniE "whiteintel|copla|\bquic\b" src
    ```
    (`Quick Assist` contains "Quic" only case-insensitively; it is fine.)
    If pages changed, run the `hexaview-smoke-test` skill first.

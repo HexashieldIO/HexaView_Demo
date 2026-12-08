@@ -52,7 +52,7 @@ react-router, lucide-react, ECharts (SVG) and hand-built SVG visuals.
 - No horizontal page scroll at 375px. Use the existing components in `src/components`
   (`ui`, `FlowMap`, `DataTable`, `Overlay`, `CustomerLogo`) and the report parts in
   `src/pages/reports/parts.tsx`.
-- Never write these words anywhere: **WhiteIntel, Nozomi, Copla, QUIC**.
+- Never write these words anywhere: **WhiteIntel, Copla, QUIC**.
 - Never define React components inside other components; they remount on every update and lose
   their state.
 - Legal or contract wording (authorisation letters, terms) comes from HexaShield's own templates.

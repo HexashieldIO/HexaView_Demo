@@ -346,6 +346,14 @@ const SPECS: Spec[] = [
   ['SAP', 'S/4HANA & Enterprise Threat Detection', 'Exposure / CAASM', { pop: 28, e: ['onprem'], k: ['sap|threat detection', 'sap|s 4hana'], r: ['ERP security events', 'Privileged transactions', 'Critical authorisations'] }],
 
   // OT / IoT
+  // pop 99 + every sector keeps this first in the category under the default sort (popularity + sector + recommended).
+  ['Nozomi Networks', 'Guardian, Arc & Vantage', 'OT / IoT', {
+    c: C, pop: 99, k: ['nozomi'],
+    r: ['Asset inventory (vendor, model, firmware, serial)', 'Network map, zones & conduits by Purdue level', 'Vulnerabilities with asset risk scoring', 'Threat, anomaly and process alerts', 'Protocol baselines and process variables', 'Wireless activity from Guardian Air (Wi-Fi, Bluetooth, cellular, LoRaWAN, Zigbee)', 'Endpoint telemetry from Arc (USB, users, processes)', 'Threat Intelligence and Asset Intelligence feed status', 'Sensor health and site coverage'],
+    f: ['IEC 62443', 'NIS2', 'NERC CIP', 'NIST SP 800-82', 'ISO 27001'],
+    s: ['maritime', 'finance', 'media', 'health', 'auto', 'defence', 'pharma', 'insurance', 'telco'],
+    d: 'OT, IoT and wireless visibility and threat detection from Nozomi Networks: passive Guardian sensors, Guardian Air for wireless, Arc endpoint sensors and the Vantage SaaS console (or the on-prem Central Management Console). Assets, vulnerabilities and alerts flow into HexaOT and HexaSOC. Read-only by policy: no actions reach the plant.',
+  }],
   ['Claroty', 'xDome (OT/IoT)', 'OT / IoT', { c: C, pop: 72, k: ['claroty|xdome|!healthcare', 'claroty|ctd'] }],
   ['Armis', 'Centrix for OT/IoT', 'OT / IoT', { c: C, pop: 70, k: ['armis|!medical'] }],
   ['Dragos', 'Platform', 'OT / IoT', { c: C, pop: 70, k: ['dragos'] }],

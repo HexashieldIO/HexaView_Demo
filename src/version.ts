@@ -9,6 +9,13 @@ export const APP_BUILT: string = __APP_BUILT__;
 /** Short release notes shown under Help & support → What's new. Newest first. */
 export const RELEASE_NOTES: { version: string; items: string[] }[] = [
   {
+    version: '1.0.10',
+    items: [
+      'Nozomi Networks added to the HexaCore Marketplace, first in OT / IoT',
+      'Reads assets, zones, vulnerabilities, alerts, wireless activity and endpoint telemetry from Guardian, Arc and Vantage',
+    ],
+  },
+  {
     version: '1.0.9',
     items: [
       'Kinneret Telecom Group: a telecoms tenant with mobile, fibre, wholesale and retail estates, priced in ₪',

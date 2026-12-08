@@ -105,7 +105,7 @@ Read before you write anything:
   pre-release content, vendors and custody (TPN, MPA, leaks, watermarks).
 - British English in prose. Concise labels. Numbers formatted with `fmtNum`, `fmtCompact`, `fmtPct`,
   `fmtAgo`, `fmtDur`, `fmtMoney(n, c.currency)`.
-- **Never** use these words anywhere: WhiteIntel, Nozomi, Copla, QUIC.
+- **Never** use these words anywhere: WhiteIntel, Copla, QUIC.
 - HexaShield platform names: HexaCore, HexaSOC, HexaInt, HexaStrike, HexaOT, HexaComply,
   HexaCustody, HexaMatrix (ATT&CK coverage), HexaAI, HexaView.
 - Do not use a gradient on large text. Keep cards dense but breathable; avoid walls of text.
